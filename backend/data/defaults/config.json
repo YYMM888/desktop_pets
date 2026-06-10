@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pet": {
+    "name": "Pixel",
+    "species": "cat"
+  },
+  "window": {
+    "always_on_top": true,
+    "start_minimized": false,
+    "position_x": 100,
+    "position_y": 100,
+    "width": 200,
+    "height": 200,
+    "opacity": 1.0
+  },
+  "behavior": {
+    "decay_interval_seconds": 60,
+    "hunger_rate": 0.5,
+    "energy_rate": -0.3,
+    "happiness_rate": -0.2
+  },
+  "storage": {
+    "data_dir": "./user_data",
+    "max_interaction_records": 50000,
+    "log_retention_days": 7,
+    "backup_count": 10
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 18721
+  }
+}

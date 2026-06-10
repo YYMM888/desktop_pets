@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "actions": [
+    {
+      "id": "feed",
+      "label": "Feed",
+      "icon": "food",
+      "cooldown_seconds": 30,
+      "effects": {
+        "hunger": -25.0,
+        "happiness": 5.0,
+        "energy": 3.0,
+        "health": 0.0
+      },
+      "triggers_behavior": "eating",
+      "animation_duration_ms": 3000
+    },
+    {
+      "id": "play",
+      "label": "Play",
+      "icon": "ball",
+      "cooldown_seconds": 60,
+      "effects": {
+        "happiness": 20.0,
+        "energy": -15.0,
+        "hunger": 5.0,
+        "health": 0.0
+      },
+      "triggers_behavior": "playing",
+      "animation_duration_ms": 5000
+    },
+    {
+      "id": "pet",
+      "label": "Pet",
+      "icon": "hand",
+      "cooldown_seconds": 5,
+      "effects": {
+        "happiness": 8.0,
+        "hunger": 0.0,
+        "energy": 0.0,
+        "health": 0.0
+      },
+      "triggers_behavior": "happy",
+      "animation_duration_ms": 2000
+    },
+    {
+      "id": "sleep",
+      "label": "Sleep",
+      "icon": "moon",
+      "cooldown_seconds": 300,
+      "effects": {
+        "energy": 50.0,
+        "hunger": 10.0,
+        "happiness": 0.0,
+        "health": 5.0
+      },
+      "triggers_behavior": "sleeping",
+      "animation_duration_ms": 10000
+    }
+  ]
+}

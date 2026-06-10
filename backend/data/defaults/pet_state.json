@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "last_updated": null,
+  "pet": {
+    "id": "",
+    "name": "Pixel",
+    "species": "cat",
+    "birth_date": null,
+    "age_days": 0
+  },
+  "stats": {
+    "hunger": 20.0,
+    "energy": 80.0,
+    "happiness": 70.0,
+    "health": 100.0
+  },
+  "behavior": {
+    "current_state": "idle",
+    "previous_state": "idle",
+    "state_entered_at": null,
+    "animation_variant": 0
+  },
+  "meta": {
+    "total_interactions": 0,
+    "times_fed": 0,
+    "times_played": 0,
+    "longest_session_minutes": 0.0
+  }
+}
